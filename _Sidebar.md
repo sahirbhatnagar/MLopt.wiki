@@ -1,6 +1,7 @@
-# Overview
-[[Home]]
 
+[Schedule](Home)
+
+# Introduction
 [[Browser benefits]]
 
 [[Features]]
