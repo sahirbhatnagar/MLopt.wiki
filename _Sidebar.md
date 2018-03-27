@@ -1,8 +1,8 @@
 
 [Schedule](Home)
 
-# Introduction
-[[Browser benefits]]
+# EE364a
+[[Convex Sets]]
 
 [[Features]]
 
