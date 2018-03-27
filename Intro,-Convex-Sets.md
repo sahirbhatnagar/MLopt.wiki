@@ -1,1 +1,0 @@
-This page will contain the discussion points for the Intro to convex sets section
